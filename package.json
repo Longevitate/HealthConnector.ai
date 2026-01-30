@@ -1,0 +1,29 @@
+{
+  "name": "healthconnector-platform",
+  "version": "1.0.0",
+  "description": "HealthConnector.ai - Marketing website and admin dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev --workspace=website",
+    "build": "npm run build --workspace=website",
+    "preview": "npm run preview --workspace=website",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "strapi:dev": "npm run develop --workspace=cms"
+  },
+  "workspaces": [
+    "website",
+    "cms"
+  ],
+  "keywords": [
+    "healthcare",
+    "epic",
+    "fhir",
+    "sveltekit",
+    "strapi"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

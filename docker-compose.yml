@@ -1,0 +1,113 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: healthconnector-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-healthconnector}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-password123}
+      POSTGRES_DB: ${POSTGRES_DB:-healthconnector_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - healthconnector-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U healthconnector"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Strapi CMS
+  strapi:
+    image: node:20-alpine
+    container_name: healthconnector-strapi
+    restart: unless-stopped
+    working_dir: /app
+    command: sh -c "npm install && npm run develop"
+    environment:
+      NODE_ENV: development
+      DATABASE_CLIENT: postgres
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_NAME: healthconnector_strapi
+      DATABASE_USERNAME: ${POSTGRES_USER:-healthconnector}
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-password123}
+      DATABASE_SSL: false
+      HOST: 0.0.0.0
+      PORT: 1337
+      APP_KEYS: ${APP_KEYS:-toBeModified1,toBeModified2,toBeModified3,toBeModified4}
+      API_TOKEN_SALT: ${API_TOKEN_SALT:-tobemodified}
+      ADMIN_JWT_SECRET: ${ADMIN_JWT_SECRET:-tobemodified}
+      TRANSFER_TOKEN_SALT: ${TRANSFER_TOKEN_SALT:-tobemodified}
+      JWT_SECRET: ${JWT_SECRET:-tobemodified}
+    ports:
+      - "1337:1337"
+    volumes:
+      - ./cms:/app
+      - /app/node_modules
+    networks:
+      - healthconnector-network
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # SvelteKit Website
+  website:
+    image: node:20-alpine
+    container_name: healthconnector-website
+    restart: unless-stopped
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0 --port 3000"
+    environment:
+      NODE_ENV: development
+      PUBLIC_STRAPI_URL: http://localhost:1337
+      PUBLIC_SITE_URL: http://localhost:3000
+      STRAPI_API_URL: http://strapi:1337
+      DATABASE_URL: postgresql://healthconnector:password123@postgres:5432/healthconnector_db
+    ports:
+      - "3000:3000"
+      - "24678:24678"  # Vite HMR
+    volumes:
+      - ./website:/app
+      - /app/node_modules
+    networks:
+      - healthconnector-network
+    depends_on:
+      - postgres
+      - strapi
+
+  # Mautic (Optional - uncomment when needed)
+  # mautic:
+  #   image: mautic/mautic:latest
+  #   container_name: healthconnector-mautic
+  #   restart: unless-stopped
+  #   environment:
+  #     MAUTIC_DB_HOST: postgres
+  #     MAUTIC_DB_NAME: healthconnector_mautic
+  #     MAUTIC_DB_USER: ${POSTGRES_USER:-healthconnector}
+  #     MAUTIC_DB_PASSWORD: ${POSTGRES_PASSWORD:-password123}
+  #     MAUTIC_TRUSTED_PROXIES: 0.0.0.0/0
+  #   ports:
+  #     - "8080:80"
+  #   volumes:
+  #     - mautic-data:/var/www/html
+  #   networks:
+  #     - healthconnector-network
+  #   depends_on:
+  #     postgres:
+  #       condition: service_healthy
+
+networks:
+  healthconnector-network:
+    driver: bridge
+
+volumes:
+  postgres-data:
+  # mautic-data:
+

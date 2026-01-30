@@ -1,0 +1,31 @@
+{
+  "name": "healthconnector-cms",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Strapi CMS for HealthConnector.ai",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi"
+  },
+  "devDependencies": {},
+  "dependencies": {
+    "@strapi/strapi": "4.25.16",
+    "@strapi/plugin-users-permissions": "4.25.16",
+    "@strapi/plugin-i18n": "4.25.16",
+    "pg": "8.13.1"
+  },
+  "author": {
+    "name": "HealthConnector.ai"
+  },
+  "strapi": {
+    "uuid": "healthconnector-cms"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT"
+}
+
