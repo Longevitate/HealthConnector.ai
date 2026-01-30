@@ -173,7 +173,7 @@
 							<span class="text-sm text-gray-700 dark:text-gray-300">On-premise deployment</span>
 						</li>
 					</ul>
-					<a href="/contact" class="btn-secondary w-full">Contact Sales</a>
+					<a href="#" class="btn-secondary w-full">Contact Sales</a>
 				</div>
 			</div>
 		</div>

@@ -80,7 +80,7 @@
 					<p class="mb-4 text-gray-600 dark:text-gray-300">
 						Interested in bringing AI-powered provider search to your organization?
 					</p>
-					<a href="/contact" class="btn-primary">Contact Us</a>
+					<a href="#" class="btn-primary">Contact Us</a>
 				</div>
 			</div>
 		</div>

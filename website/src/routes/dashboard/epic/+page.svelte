@@ -61,7 +61,7 @@
 			<AlertCircle class="mt-0.5 h-5 w-5 flex-shrink-0 text-blue-600" />
 			<div class="text-sm text-blue-700 dark:text-blue-300">
 				<strong>Need help?</strong> Check our
-				<a href="/docs/epic-integration" class="underline">Epic integration guide</a>
+				<a href="#" class="underline">Epic integration guide</a>
 				for step-by-step instructions on obtaining your credentials from Epic.
 			</div>
 		</div>

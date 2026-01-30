@@ -12,6 +12,7 @@
   },
   "devDependencies": {
     "@sveltejs/adapter-node": "^5.2.9",
+    "@sveltejs/adapter-static": "^3.0.10",
     "@sveltejs/kit": "^2.15.7",
     "@sveltejs/vite-plugin-svelte": "^4.0.3",
     "@types/node": "^22.10.5",
@@ -30,4 +31,3 @@
     "tailwind-merge": "^2.6.0"
   }
 }
-

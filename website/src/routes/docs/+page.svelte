@@ -38,7 +38,7 @@
 
 			<div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 				<!-- Getting Started -->
-				<a href="/docs/getting-started" class="healthcare-card group hover:border-blue-500">
+				<a href="#" class="healthcare-card group hover:border-blue-500">
 					<div class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-blue-100 transition-colors group-hover:bg-blue-600 dark:bg-blue-900">
 						<Rocket class="h-6 w-6 text-blue-600 transition-colors group-hover:text-white dark:text-blue-400" />
 					</div>
@@ -49,7 +49,7 @@
 				</a>
 
 				<!-- Epic Integration -->
-				<a href="/docs/epic-integration" class="healthcare-card group hover:border-blue-500">
+				<a href="#" class="healthcare-card group hover:border-blue-500">
 					<div class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-teal-100 transition-colors group-hover:bg-teal-600 dark:bg-teal-900">
 						<Settings class="h-6 w-6 text-teal-600 transition-colors group-hover:text-white dark:text-teal-400" />
 					</div>
@@ -60,7 +60,7 @@
 				</a>
 
 				<!-- API Reference -->
-				<a href="/docs/api-reference" class="healthcare-card group hover:border-blue-500">
+				<a href="#" class="healthcare-card group hover:border-blue-500">
 					<div class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-purple-100 transition-colors group-hover:bg-purple-600 dark:bg-purple-900">
 						<Code class="h-6 w-6 text-purple-600 transition-colors group-hover:text-white dark:text-purple-400" />
 					</div>
@@ -71,7 +71,7 @@
 				</a>
 
 				<!-- Guides -->
-				<a href="/docs/guides" class="healthcare-card group hover:border-blue-500">
+				<a href="#" class="healthcare-card group hover:border-blue-500">
 					<div class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-orange-100 transition-colors group-hover:bg-orange-600 dark:bg-orange-900">
 						<BookOpen class="h-6 w-6 text-orange-600 transition-colors group-hover:text-white dark:text-orange-400" />
 					</div>
@@ -86,19 +86,19 @@
 			<div class="mt-16">
 				<h2 class="mb-6 text-2xl font-bold text-gray-900 dark:text-white">Popular Topics</h2>
 				<div class="grid gap-4 md:grid-cols-2">
-					<a href="/docs/epic-credentials" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
+					<a href="#" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
 						<h3 class="font-semibold text-gray-900 dark:text-white">Setting Up Epic Credentials</h3>
 						<p class="text-sm text-gray-600 dark:text-gray-400">Learn how to obtain and configure your Epic FHIR credentials</p>
 					</a>
-					<a href="/docs/testing" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
+					<a href="#" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
 						<h3 class="font-semibold text-gray-900 dark:text-white">Testing in Sandbox</h3>
 						<p class="text-sm text-gray-600 dark:text-gray-400">Test your integration safely before going live</p>
 					</a>
-					<a href="/docs/troubleshooting" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
+					<a href="#" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
 						<h3 class="font-semibold text-gray-900 dark:text-white">Troubleshooting</h3>
 						<p class="text-sm text-gray-600 dark:text-gray-400">Common issues and how to resolve them</p>
 					</a>
-					<a href="/docs/security" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
+					<a href="#" class="rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
 						<h3 class="font-semibold text-gray-900 dark:text-white">Security & Compliance</h3>
 						<p class="text-sm text-gray-600 dark:text-gray-400">HIPAA compliance, encryption, and best practices</p>
 					</a>

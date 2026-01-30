@@ -146,7 +146,7 @@
 					<span class="font-medium text-gray-900 dark:text-white">Configure Epic Credentials</span>
 					<ArrowRight class="h-5 w-5 text-gray-400" />
 				</a>
-				<a href="/dashboard/api-keys" class="flex items-center justify-between rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
+				<a href="#" class="flex items-center justify-between rounded-lg border border-gray-200 p-4 transition-colors hover:border-blue-500 dark:border-gray-800">
 					<span class="font-medium text-gray-900 dark:text-white">Generate API Key</span>
 					<ArrowRight class="h-5 w-5 text-gray-400" />
 				</a>

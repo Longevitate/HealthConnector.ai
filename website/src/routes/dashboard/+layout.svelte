@@ -18,9 +18,9 @@
 	const navigation = [
 		{ name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
 		{ name: 'Epic Integration', href: '/dashboard/epic', icon: Database },
-		{ name: 'API Keys', href: '/dashboard/api-keys', icon: Key },
-		{ name: 'Settings', href: '/dashboard/settings', icon: Settings },
-		{ name: 'Billing', href: '/dashboard/billing', icon: CreditCard }
+		{ name: 'API Keys', href: '#', icon: Key },
+		{ name: 'Settings', href: '#', icon: Settings },
+		{ name: 'Billing', href: '#', icon: CreditCard }
 	];
 
 	function isActive(href: string) {

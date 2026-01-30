@@ -205,9 +205,9 @@
 
 					<p class="text-center text-xs text-gray-600 dark:text-gray-400">
 						By signing up, you agree to our
-						<a href="/legal/terms" class="text-blue-600 hover:underline">Terms of Service</a>
+						<a href="#" class="text-blue-600 hover:underline">Terms of Service</a>
 						and
-						<a href="/legal/privacy" class="text-blue-600 hover:underline">Privacy Policy</a>
+						<a href="#" class="text-blue-600 hover:underline">Privacy Policy</a>
 					</p>
 				</form>
 			</div>

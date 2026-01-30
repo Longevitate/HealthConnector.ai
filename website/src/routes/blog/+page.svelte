@@ -58,7 +58,7 @@
 
 			<div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 				{#each posts as post}
-					<a href="/blog/{post.slug}" class="healthcare-card group hover:border-blue-500">
+					<a href="#" class="healthcare-card group hover:border-blue-500">
 						<div class="mb-4">
 							<span class="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-800 dark:bg-blue-900 dark:text-blue-300">
 								{post.category}
